@@ -40,3 +40,4 @@ Flurry Analytics is a very popular multi-platform app-specific analytics platfor
 * **+** Simple 1-line configuration to get started.
 * **+** User demographic support.
 * **-** No Windows 8 client.
+* **-** No custom dimensions or metrics.
