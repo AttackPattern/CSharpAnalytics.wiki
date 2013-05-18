@@ -12,7 +12,7 @@ Product | Licence | Offline | Platforms | Customs | Devices |
 
 ### Other analytics options
 
-If you're not sold on Google Analytic's there are a variety of other mechanisms that might work for you.
+If you're not sold on Google Analytics there are a variety alternatives out that might work for you.
 
 #### [Piwik](http://piwik.org/)
 Piwik aims to be an open-source alternative to Google Analytics.
