@@ -36,8 +36,7 @@ Flurry Analytics is a very popular multi-platform app-specific analytics platfor
 
 * **+** Clients for WP8, iOS, Android, BlackBerry and Java.
 * **+** Free to use.
-* **+** Nice dashboard and interface.
 * **+** Simple 1-line configuration to get started.
-* **+** User demographic support.
+* **+** User demographic and device detail support.
 * **-** No Windows 8 client.
 * **-** No custom dimensions or metrics.
