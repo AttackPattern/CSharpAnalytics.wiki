@@ -9,6 +9,7 @@ Product | Licence | Offline | Platforms | Customs | Devices |
 [CSharpAnalytics](https://github.com/AttackPattern/CSharpAnalytics) | Apache 2 | Yes | .NET45, Win8 | Yes | Yes |
 [GoogleAnalayticsTracker](https://github.com/maartenba/GoogleAnalyticsTracker)| Ms-PL | No| Win8, WP7, WP8 | Yes | No |
 [Google Analytics for WinRT](http://w8ga.codeplex.com/) | MIT | No | Win8 | No | Yes |
+[Microsoft Silverlight Analytics ](http://msaf.codeplex.com/) | Ms-PL | Yes | SL, WPF, WP7 | Yes | No |
 
 ### Other analytics options
 
