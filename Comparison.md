@@ -16,6 +16,7 @@ Piwik aims to be an open-source alternative to Google Analytics.
 * **+** Clients for Ruby, Python, Java and .NET.
 * **-** No client for iOS.
 * **-** Clients are licensed with GPL v3 which means your product must also be GPL v3.
+* **-** No Windows 8 specific helpers or assistance in tracking events.
 
 #### [MarkedUp](https://markedup.com)
 MarkedUp is a Windows 8 specific analytics service that is free for the first 1 million data points per month.
