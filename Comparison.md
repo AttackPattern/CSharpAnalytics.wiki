@@ -1,13 +1,18 @@
-CSharpAnalytics isn't your only option but we think it is the best.
+CSharpAnalytics isn't your only option but we think it is the best. Here are the alternatives and how we stack up.
 
 ### Google Analytics clients
 
-Product | Licence | Offline | Tracker | Platforms | Customs | Devices |
---------|---------|---------|---------|-----------|---------|---------|
-CSharpAnalaytics | Apache 2 | Yes | MP, UTM | .NET45, Win8 | Yes | Yes |
-[GoogleAnalayticsTracker](https://github.com/maartenba/GoogleAnalyticsTracker)| Ms-PL | No | UTM | Win8, WP7, WP8 | Yes | No |
+CSharpAnalytics is the only C#/.NET library to also support Google's new Measurement Protocol which has superior support for tracking application usage than the older Urchin (UTM) web-focused tracker. 
+
+Product | Licence | Offline | Platforms | Customs | Devices |
+--------|---------|---------|-----------|---------|---------|
+[CSharpAnalytics](https://github.com/AttackPattern/CSharpAnalytics) | Apache 2 | Yes | .NET45, Win8 | Yes | Yes |
+[GoogleAnalayticsTracker](https://github.com/maartenba/GoogleAnalyticsTracker)| Ms-PL | No| Win8, WP7, WP8 | Yes | No |
+[Google Analytics for WinRT](http://w8ga.codeplex.com/) | MIT | No | Win8 | No | Yes |
 
 ### Other analytics options
+
+If you're not sold on Google Analytic's there are a variety of other mechanisms that might work for you.
 
 #### [Piwik](http://piwik.org/)
 Piwik aims to be an open-source alternative to Google Analytics.
@@ -26,3 +31,12 @@ MarkedUp is a Windows 8 specific analytics service that is free for the first 1 
 * **-** No clients for any other platforms.
 * **-** Requires you manually track page navigation, wire up suspend/resume etc.
 
+#### [Flurry Analytics](http://www.flurry.com/flurry-analytics.html)
+Flurry Analytics is a very popular multi-platform app-specific analytics platform that is available for free.
+
+* **+** Clients for WP8, iOS, Android, BlackBerry and Java.
+* **+** Free to use.
+* **+** Nice dashboard and interface.
+* **+** Simple 1-line configuration to get started.
+* **+** User demographic support.
+* **-** No Windows 8 client.
