@@ -41,3 +41,10 @@ Flurry Analytics is a very popular multi-platform app-specific analytics platfor
 * **+** User demographic and device detail support.
 * **-** No Windows 8 client.
 * **-** No custom dimensions or metrics.
+
+#### [SnowPlow](http://snowplowanalytics.com/)
+
+* **+** Open source clients and servers.
+* **-** No app clients, just web.
+* **-** No real-time support.
+* **-** Difficult to install/configure server.
