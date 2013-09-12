@@ -2,8 +2,7 @@ AutoMeasurement is a start but you'll certainly want to go further.
 
 ## To allow users to opt in/out
 
-There is a bindable class called AnalyticsUserOptions that can be bound to that automatically takes care of switching
-AutoMeasurement on and off. See the OptionsFlyout in the Windows 8 sample application for an example of usage.
+You can either call AutoMeasurement.SetOptOut (only required if the user changes their choice as the value is persisted and restored for you) or there is a bindable class called AnalyticsUserOptions that can be bound to that automatically takes care of opting in and out. See the OptionsFlyout in the Windows 8 sample application for an example of usage.
 
 ## To give a page a different name in analytics
 
@@ -35,3 +34,9 @@ var timedActivity = new AutoTimedEventActivity("Loading", "Pictures");
 // do something that takes time
 AutoMeasurement.Client.Track(timedActivity);
 ```
+
+## For sample rates
+
+Sample rates allow you to reduce the amount of data going in to Google Analytics by randomly selecting a certain percentage of installations to be captured.
+
+While this would be a useful feature it is **not recommended at this time** as there is no facility on the analytics dashboard to automatically adjust absolute numbers to compensate for this. Additionally should you change the sample rate you'd need to bump the app version number and break the figures down by app version to compensate for the app version numbers on a case-by-case basis.
