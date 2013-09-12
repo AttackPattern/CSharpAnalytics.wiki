@@ -25,6 +25,11 @@ If you want to track when the video "Today's News" is played back:
 
 `AutoMeasurement.Client.TrackEvent("Play", "Video", "Today's News");`
 
+There are two additional fields available for events:
+* Value - a numeric integer that is averaged and often used for timing
+* nonInteraction - setting this to true prevents the event from being used in bounce calculations
+
+
 ## For timing
 
 If you want to track how long something takes:
