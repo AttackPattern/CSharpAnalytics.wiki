@@ -45,3 +45,5 @@ AutoMeasurement.Client.Track(timedActivity);
 Sample rates allow you to reduce the amount of data going in to Google Analytics by randomly selecting a certain percentage of installations to be captured.
 
 While this would be a useful feature it is **not recommended at this time** as there is no facility on the analytics dashboard to automatically adjust absolute numbers to compensate for this. Additionally should you change the sample rate you'd need to bump the app version number and break the figures down by app version to compensate for the app version numbers on a case-by-case basis.
+
+Note that these are not limitations of CSharpAnalytics but limitations of Google Analytics.
