@@ -10,20 +10,24 @@ The default name for a page is the class name of the page with "Page" removed fr
 
 For a screen name that doesn't change based on data consider adding the AnalyticsScreenName attribute to the page class. e.g.
 
-```
+```csharp
 [AnalyticsScreenName("Top news")]
 class TopNewsPage {
 ```
 
 For screen names that change depending on the data the screen is displaying add ITrackOwnView to the Page class. This empty marker interface does not require you do anything but signals to AutoMeasurement that you will track the screen view yourself. To do that you would add a line of code to the LoadState method of your page once the data has been loaded, e.g.
 
-`AutoMeasurement.Client.TrackAppView(item.Title);`
+```csharp
+AutoMeasurement.Client.TrackAppView(item.Title);
+```
  
 ## For additional user events
 
 If you want to track when the video "Today's News" is played back:
 
-`AutoMeasurement.Client.TrackEvent("Play", "Video", "Today's News");`
+```csharp
+AutoMeasurement.Client.TrackEvent("Play", "Video", "Today's News");
+```
 
 There are two additional fields available for events:
 * Value - a numeric integer that is averaged and often used for timing
@@ -34,7 +38,7 @@ There are two additional fields available for events:
 
 If you want to track how long something takes:
 
-```
+``````csharp
 var timedActivity = new AutoTimedEventActivity("Loading", "Pictures");
 // do something that takes time
 AutoMeasurement.Client.Track(timedActivity);
